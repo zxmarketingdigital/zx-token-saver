@@ -73,11 +73,11 @@ if [[ -f "$CODEX_FLAG" && "$CODE_MATCH" -eq 1 ]]; then
   CODEX_NIVEL=$(grep -m1 '^nivel=' "$CODEX_FLAG" 2>/dev/null | cut -d= -f2)
   CODEX_NIVEL="${CODEX_NIVEL:-normal}"
   if [[ "$CODEX_NIVEL" == "super" ]]; then
-    CODEX_MODEL="gpt-5.6-terra"; CODEX_LABEL="Codex Terra"; CODEX_NIVEL_LABEL="SUPER"
+    CODEX_MODEL="gpt-6.1-terra"; CODEX_LABEL="Codex Terra"; CODEX_NIVEL_LABEL="SUPER"
     KIMI_FALLBACK_ARG=""              # default kimi-k2.7-code = papel do Terra
     KIMI_FALLBACK_LABEL="kimi-k2.7-code (default, espelha Terra)"
   else
-    CODEX_MODEL="gpt-5.6-sol"; CODEX_LABEL="Codex Sol"; CODEX_NIVEL_LABEL="normal"
+    CODEX_MODEL="gpt-6.2-sol"; CODEX_LABEL="Codex Sol"; CODEX_NIVEL_LABEL="normal"
     KIMI_FALLBACK_ARG=" --model kimi-k3"  # espelha Sol
     KIMI_FALLBACK_LABEL="kimi-k3 (--model kimi-k3, espelha Sol)"
   fi
