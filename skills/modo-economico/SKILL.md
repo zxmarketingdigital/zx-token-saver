@@ -20,8 +20,8 @@ Liga ou desliga o **modo econômico**. Fluxo fixo, sem análise: interpretar qua
 
 | Nível | Quem implementa | Quando usar |
 |-------|------------------|-------------|
-| **normal** (default) | **Codex SOL** (`model="gpt-5.6-sol"`) — mais capaz, é o topo de linha da família "astros"; mesma cota-zero do plano ChatGPT (Codex Plus) | "liga o modo econômico" genérico — economiza cota Claude sem abrir mão de qualidade de implementação |
-| **super** | **Codex TERRA** (`model="gpt-5.6-terra"`) — mais rápido/leve, o mesmo modelo que hoje serve de fallback quando o Sol esgota quota | "modo super econômico" / cota do Codex Plus (Sol) também apertada, ou tarefa simples o bastante pra não precisar do Sol |
+| **normal** (default) | **Codex SOL** (`model="gpt-6.2-sol"`) — mais capaz, é o topo de linha da família "astros"; mesma cota-zero do plano ChatGPT (Codex Plus) | "liga o modo econômico" genérico — economiza cota Claude sem abrir mão de qualidade de implementação |
+| **super** | **Codex TERRA** (`model="gpt-6.1-terra"`) — mais rápido/leve, o mesmo modelo que hoje serve de fallback quando o Sol esgota quota | "modo super econômico" / cota do Codex Plus (Sol) também apertada, ou tarefa simples o bastante pra não precisar do Sol |
 
 Ambos rodam no `codex exec --sandbox workspace-write` de sempre (zero cota Claude); o que muda é só o parâmetro `-c model=`. O nível fica gravado dentro do flag `~/.claude/.modo-economico` (campo `nivel=normal|super`) — arquivo ausente = CODEX desligado; presente sem o campo = compat com flags antigos, trata como `normal`.
 
